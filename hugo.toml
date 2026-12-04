@@ -2,8 +2,10 @@ baseURL = 'https://iceberg.dbj.org/'
 languageCode = 'en-us'
 title = 'Debtberg'
 theme = 'PaperMod'
-paginate = 10
 copyright = '&copy; dbj.org'
+
+[pagination]
+  pagerSize = 10
 
 [params]
   author = 'Dusan B. Jovanovic'
@@ -65,8 +67,8 @@ copyright = '&copy; dbj.org'
     url = '/search/'
     weight = 2
   [[menu.main]]
-    name = 'DBJ Guide'
-    url = 'https://guide.dbj.org'
+    name = 'Resilient ROI'
+    url = 'https://resilientroi.com'
     weight = 3
   [[menu.main]]
     name = 'DBJ Method'
