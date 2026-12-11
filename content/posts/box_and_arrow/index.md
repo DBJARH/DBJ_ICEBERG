@@ -7,6 +7,8 @@ chapters: ["method"]
 author: "Dusan B. Jovanovic"
 draft: false
 version: 0.1
+cover:
+  image: "cover.png"
 ---
 
 DBJ Method uses box and arrow diagrams. Nothing more.
