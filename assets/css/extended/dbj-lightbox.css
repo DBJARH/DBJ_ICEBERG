@@ -1,0 +1,45 @@
+/* dbj-lightbox.css — styles for dbj-lightbox.js.
+ *
+ * Harmless when the lightbox is switched off: nothing carries these classes
+ * unless the script has run.
+ */
+
+.dbj-zoomable {
+  cursor: zoom-in;
+  display: block;
+  max-width: 25%;
+  margin: 0 auto;
+}
+
+a.dbj-zoomable img {
+  display: block;
+  width: 100%;
+}
+
+/* An image used as a table's first-column illustration fills its column
+ * instead of the standalone 25% rule above. */
+.post-content table:not(.highlighttable) td img.dbj-zoomable {
+  max-width: 100%;
+  width: 100%;
+  margin: 0;
+}
+
+.dbj-lightbox {
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2vmin;
+  background: rgba(0, 0, 0, 0.85);
+  cursor: zoom-out;
+}
+
+.dbj-lightbox img {
+  max-width: 96vw;
+  max-height: 96vh;
+  width: auto;
+  height: auto;
+  background: #fff;
+}

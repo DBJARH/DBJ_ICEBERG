@@ -1,0 +1,20 @@
+/* dbj-table.css — narrow first column for post-content tables.
+ *
+ * Leaves code tables (.highlighttable) alone.
+ */
+
+.post-content table:not(.highlighttable) {
+  table-layout: fixed;
+  width: 100%;
+}
+
+.post-content table:not(.highlighttable) th:first-child,
+.post-content table:not(.highlighttable) td:first-child {
+  width: 25%;
+}
+
+/* A first column that is just an image (the image+caption tables) gets the
+ * narrower width those use, instead of the general 25% above. */
+.post-content table:not(.highlighttable) td:first-child:has(img) {
+  width: 20%;
+}

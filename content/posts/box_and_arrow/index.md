@@ -9,6 +9,7 @@ draft: false
 version: 0.1
 cover:
   image: "cover.png"
+lightbox: true
 ---
 
 DBJ Method uses box and arrow diagrams. Nothing more.
@@ -33,8 +34,28 @@ C4 fixes the zoom levels across all diagrams. DBJ Method keeps meaning local to 
 
 ## Too simple*
 
-A standard or method like DBJ Method, that spans diagrams across the domain divide, only pays off when multiple roles can assemble them into one system-wide model. Each DBJ Method diagram shows its own context; the diagramming standard is overhead.
+| | |
+|---|---|
+| ![Conceptual, logical and physical architecture of the same Person/Email example, each with its own one-line context](boxandarrow.drawio.png) | A standard or method like DBJ Method, that spans diagrams across the domain divide, only pays off when multiple roles can assemble them into one system-wide model. Each DBJ Method diagram shows its own context; the diagramming standard is overhead. <br/>(*) I love that remark. Pure fear of simplicity. |
 
-* I love that remark. Fear of simplicity.
+## The same, in C4
 
-![Conceptual, logical and physical architecture of the same Person/Email example, each with its own one-line context](boxandarrow.drawio.png)
+The Person/Email example above, redrawn to the C4 spec:
+
+| Box and arrow | C4 diagram |
+|---|---|
+| Conceptual | System Context |
+| Logical | Container |
+| Physical | Deployment |
+
+| | |
+|---|---|
+| ![The same Person/Email example in C4 notation: System Context, Container and Deployment diagrams](boxandarrow.c4.png) | C4 has no conceptual level. System Context is the closest, and it is still about a software system. <br/> <br/>And there is a lot of C4 "paraphernalia". Some cognitive effort is in order here.|
+
+What C4 adds:
+
+- A type tag on every element: `[Person]`, `[Software System]`, `[Container]`, `[Deployment Node]`.
+- A description on every element.
+- Relationships labelled "description [technology]".
+- A key on every diagram, in place of the one line of context.
+- New elements: a container and a system boundary at the Container level, and a node at the Deployment level.
