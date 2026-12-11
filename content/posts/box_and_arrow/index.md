@@ -7,8 +7,6 @@ chapters: ["method"]
 author: "Dusan B. Jovanovic"
 draft: false
 version: 0.1
-cover:
-  image: "boxandarrow.drawio.png"
 ---
 
 DBJ Method uses box and arrow diagrams. Nothing more.
@@ -36,3 +34,5 @@ C4 fixes the zoom levels across all diagrams. DBJ Method keeps meaning local to 
 A standard or method like DBJ Method, that spans diagrams across the domain divide, only pays off when multiple roles can assemble them into one system-wide model. Each DBJ Method diagram shows its own context; the diagramming standard is overhead.
 
 * I love that remark. Fear of simplicity.
+
+![Conceptual, logical and physical architecture of the same Person/Email example, each with its own one-line context](boxandarrow.drawio.png)

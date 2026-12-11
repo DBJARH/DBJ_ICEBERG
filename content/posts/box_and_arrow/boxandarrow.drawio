@@ -4,22 +4,68 @@
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
+
+        <mxCell id="concA-title" parent="1" style="text;whiteSpace=wrap;html=1;align=left;fontSize=12;fontStyle=1" value="Conceptual Architecture" vertex="1">
+          <mxGeometry height="20" width="300" x="90" y="0" as="geometry" />
+        </mxCell>
+        <mxCell id="concA-4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;" value="" vertex="1">
+          <mxGeometry height="210" width="430" x="90" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="concA-edge" edge="1" parent="1" source="concA-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeWidth=2;fontStyle=1" target="concA-2" value="communicates with">
+          <mxGeometry relative="1" x="0.0435" y="10" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="concA-1" parent="1" style="whiteSpace=wrap;html=1;strokeWidth=2;fontStyle=1" value="Person" vertex="1">
+          <mxGeometry height="60" width="120" x="130" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="concA-context" parent="1" style="text;whiteSpace=wrap;html=1;align=center;fontSize=10;" value="&lt;b&gt;Context:&lt;/b&gt;&amp;nbsp;&lt;div&gt;boxes = business/information capabilities; arrows = information dependency.&lt;/div&gt;" vertex="1">
+          <mxGeometry height="40" width="340" x="130" y="170" as="geometry" />
+        </mxCell>
+        <mxCell id="concA-2" parent="1" style="whiteSpace=wrap;html=1;strokeWidth=2;fontStyle=1" value="Email" vertex="1">
+          <mxGeometry height="60" width="120" x="365" y="60" as="geometry" />
+        </mxCell>
+
+        <mxCell id="logA-title" parent="1" style="text;whiteSpace=wrap;html=1;align=left;fontSize=12;fontStyle=1" value="Logical Architecture" vertex="1">
+          <mxGeometry height="20" width="300" x="90" y="250" as="geometry" />
+        </mxCell>
         <mxCell id="eyu-jq-uCUp2AMwWEIZS-3" edge="1" parent="1" source="bAfcBh80gsZop_a3U4ZW-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeWidth=2;fontStyle=1" target="eyu-jq-uCUp2AMwWEIZS-2" value="read / write">
           <mxGeometry relative="1" x="0.0435" y="10" as="geometry">
             <mxPoint as="offset" />
           </mxGeometry>
         </mxCell>
         <mxCell id="bAfcBh80gsZop_a3U4ZW-1" parent="1" style="whiteSpace=wrap;html=1;strokeWidth=2;fontStyle=1" value="Person" vertex="1">
-          <mxGeometry height="60" width="120" x="130" y="80" as="geometry" />
+          <mxGeometry height="60" width="120" x="130" y="310" as="geometry" />
         </mxCell>
         <mxCell id="eyu-jq-uCUp2AMwWEIZS-1" parent="1" style="text;whiteSpace=wrap;html=1;align=center;fontSize=10;" value="&lt;b&gt;Context:&lt;/b&gt;&amp;nbsp;&lt;div&gt;boxes = deployable services; arrows = synchronous calls.&lt;/div&gt;" vertex="1">
-          <mxGeometry height="40" width="340" x="130" y="190" as="geometry" />
+          <mxGeometry height="40" width="340" x="130" y="420" as="geometry" />
         </mxCell>
         <mxCell id="eyu-jq-uCUp2AMwWEIZS-2" parent="1" style="whiteSpace=wrap;html=1;strokeWidth=2;fontStyle=1" value="Email" vertex="1">
-          <mxGeometry height="60" width="120" x="365" y="80" as="geometry" />
+          <mxGeometry height="60" width="120" x="365" y="310" as="geometry" />
         </mxCell>
         <mxCell id="eyu-jq-uCUp2AMwWEIZS-4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;" value="" vertex="1">
-          <mxGeometry height="210" width="430" x="90" y="40" as="geometry" />
+          <mxGeometry height="210" width="430" x="90" y="270" as="geometry" />
+        </mxCell>
+
+        <mxCell id="physA-title" parent="1" style="text;whiteSpace=wrap;html=1;align=left;fontSize=12;fontStyle=1" value="Physical Architecture" vertex="1">
+          <mxGeometry height="20" width="300" x="90" y="500" as="geometry" />
+        </mxCell>
+        <mxCell id="physA-4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;" value="" vertex="1">
+          <mxGeometry height="210" width="430" x="90" y="520" as="geometry" />
+        </mxCell>
+        <mxCell id="physA-edge" edge="1" parent="1" source="physA-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeWidth=2;fontStyle=1" target="physA-2" value="SMTP / IMAP">
+          <mxGeometry relative="1" x="0.0435" y="10" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="physA-1" parent="1" style="whiteSpace=wrap;html=1;strokeWidth=2;fontStyle=1" value="Person" vertex="1">
+          <mxGeometry height="60" width="120" x="130" y="560" as="geometry" />
+        </mxCell>
+        <mxCell id="physA-context" parent="1" style="text;whiteSpace=wrap;html=1;align=center;fontSize=10;" value="&lt;b&gt;Context:&lt;/b&gt;&amp;nbsp;&lt;div&gt;boxes = compute/network nodes; arrows = network protocol.&lt;/div&gt;" vertex="1">
+          <mxGeometry height="40" width="340" x="130" y="670" as="geometry" />
+        </mxCell>
+        <mxCell id="physA-2" parent="1" style="whiteSpace=wrap;html=1;strokeWidth=2;fontStyle=1" value="Email" vertex="1">
+          <mxGeometry height="60" width="120" x="365" y="560" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
