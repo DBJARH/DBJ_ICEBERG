@@ -7,6 +7,29 @@
 <meta property="og:image" content="{{ "dbj-org-logo.jpg" | absURL }}" />
 <meta property="twitter:image" content="{{ "dbj-org-logo.jpg" | absURL }}" />
 {{- end }}
+{{- /* Image lightbox, off unless switched on. Site-wide with
+
+         [params]
+           lightbox = true
+
+       in hugo.toml, and per page with `lightbox: true` or `lightbox: false`
+       in the front matter — the page wins.
+
+       This lives in extend_head.html, not extend_footer.html: baseof.html
+       wraps footer.html in partialCached keyed on .Layout/.Kind/hideFooter/
+       ShowCodeCopyButtons, none of which vary with this page's `lightbox`
+       param, so a conditional placed in extend_footer.html would be decided
+       once and reused, wrong, for every other page sharing that cache key.
+       head.html carries no such cache, so the per-page check here is safe. */ -}}
+{{- $lightbox := site.Params.lightbox -}}
+{{- if ne .Params.lightbox nil -}}{{- $lightbox = .Params.lightbox -}}{{- end -}}
+{{- if $lightbox -}}
+{{- with resources.Get "js/dbj-lightbox.js" -}}
+{{- $js := . | minify | fingerprint -}}
+<script src="{{ $js.RelPermalink }}" integrity="{{ $js.Data.Integrity }}" defer></script>
+{{- end -}}
+{{- end -}}
+
 {{- /* Mermaid — only loaded on pages that actually contain a diagram. */ -}}
 {{- if findRE "language-mermaid" .Content }}
 {{- $mermaid := resources.Get "js/mermaid.min.js" | fingerprint }}

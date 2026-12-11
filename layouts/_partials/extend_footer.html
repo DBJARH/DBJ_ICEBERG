@@ -1,19 +1,5 @@
 {{- /* Footer custom content area start */ -}}
 {{- /*     Insert any custom code web-analytics, resources, etc. here */ -}}
 {{- /* Footer custom content area end */ -}}
-
-{{- /* Image lightbox, off unless switched on. Site-wide with
-
-         [params]
-           lightbox = true
-
-       in hugo.toml, and per page with `lightbox: true` or `lightbox: false`
-       in the front matter — the page wins. */ -}}
-{{- $lightbox := site.Params.lightbox -}}
-{{- if ne .Params.lightbox nil -}}{{- $lightbox = .Params.lightbox -}}{{- end -}}
-{{- if $lightbox -}}
-{{- with resources.Get "js/dbj-lightbox.js" -}}
-{{- $js := . | minify | fingerprint -}}
-<script src="{{ $js.RelPermalink }}" integrity="{{ $js.Data.Integrity }}" defer></script>
-{{- end -}}
-{{- end -}}
+{{- /* The image lightbox script tag lives in extend_head.html, not here:
+       see the comment there for why. */ -}}

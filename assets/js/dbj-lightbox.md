@@ -14,7 +14,7 @@ dependencies, no build step, about 90 lines of plain JavaScript.
 |---|---|
 | `assets/js/dbj-lightbox.js` | The script. |
 | `assets/css/extended/dbj-lightbox.css` | Overlay styling. PaperMod loads everything under `assets/css/extended/`. |
-| `layouts/_partials/extend_footer.html` | Emits the `<script>` tag, but only when the lightbox is switched on. |
+| `layouts/_partials/extend_head.html` | Emits the `<script>` tag, but only when the lightbox is switched on. Lives in `extend_head.html`, not `extend_footer.html`: PaperMod's `baseof.html` wraps `footer.html` in `partialCached`, keyed on values that don't vary with this page's `lightbox` param, so a conditional there gets decided once and wrongly reused across pages. `head.html` carries no such cache. |
 
 ## Switching it on
 
