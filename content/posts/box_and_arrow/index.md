@@ -32,11 +32,11 @@ DBJ Method covers every category of architecture: business, product and technolo
 
 C4 fixes the zoom levels across all diagrams. DBJ Method keeps meaning local to each diagram and states it in that one line.
 
-## Too simple*
+## DBJ Diagram is too simple*
 
 | | |
 |---|---|
-| ![Conceptual, logical and physical architecture of the same Person/Email example, each with its own one-line context](boxandarrow.drawio.png) | A standard or method like DBJ Method, spans diagrams across the domain divide. Also spans multiple roles, that  assemble them into system-wide models. Each DBJ Method diagram explains it all with its own one-line context; the diagramming standard is overhead. <br/><br>(*) I love that remark: "Too simple". Pure fear of simplicity. |
+| ![Conceptual, logical and physical architecture of the same Person/Email example, each with its own one-line context](boxandarrow.drawio.png) | A standard or method like DBJ Method, spans diagrams across the domain divide. Also spans multiple roles, that  assemble them into system-wide models. Each DBJ Method diagram explains it all with its own one-line context; the diagramming standard is overhead. <br/><br>(*) I love that remark: "Too simple". Pure [fear of simplicity](https://bonniehoinsights.com/2022/05/05/our-fear-of-simplicity/). |
 
 ## The same, in C4
 
