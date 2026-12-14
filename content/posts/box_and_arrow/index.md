@@ -36,21 +36,13 @@ C4 fixes the zoom levels across all diagrams. DBJ Method keeps meaning local to 
 
 | | |
 |---|---|
-| ![Conceptual, logical and physical architecture of the same Person/Email example, each with its own one-line context](boxandarrow.drawio.png) | A standard or method like DBJ Method, that spans diagrams across the domain divide, only pays off when multiple roles can assemble them into one system-wide model. Each DBJ Method diagram shows its own context; the diagramming standard is overhead. <br/>(*) I love that remark. Pure fear of simplicity. |
+| ![Conceptual, logical and physical architecture of the same Person/Email example, each with its own one-line context](boxandarrow.drawio.png) | A standard or method like DBJ Method, spans diagrams across the domain divide. Also spans multiple roles, that  assemble them into system-wide models. Each DBJ Method diagram explains it all with its own one-line context; the diagramming standard is overhead. <br/><br>(*) I love that remark: "Too simple". Pure fear of simplicity. |
 
 ## The same, in C4
 
-The Person/Email example above, redrawn to the C4 spec:
-
-| Box and arrow | C4 diagram |
-|---|---|
-| Conceptual | System Context |
-| Logical | Container |
-| Physical | Deployment |
-
 | | |
 |---|---|
-| ![The same Person/Email example in C4 notation: System Context, Container and Deployment diagrams](boxandarrow.c4.png) | C4 has no conceptual level. System Context is the closest, and it is still about a software system. <br/> <br/>And there is a lot of C4 "paraphernalia". Some cognitive effort is in order here.|
+| <figure><img src="boxandarrow.c4.png" alt="The same Person/Email example in C4 notation: System Context, Container and Deployment diagrams"></figure> | The Person/Email example above, redrawn to the C4 spec:<br/><br/><table><tr><th>Box and arrow</th><th>C4 diagram</th></tr><tr><td>Conceptual</td><td>System Context</td></tr><tr><td>Logical</td><td>Container</td></tr><tr><td>Physical</td><td>Deployment</td></tr></table><br/>C4 has no conceptual level. System Context is the closest, and it is still about a software system. <br/><br/>And there is a lot of C4 "paraphernalia". Some cognitive effort is in order here.|
 
 What C4 adds:
 
