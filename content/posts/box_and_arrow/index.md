@@ -44,7 +44,7 @@ C4 fixes the zoom levels across all diagrams. DBJ Method keeps meaning local to 
 |---|---|
 | <figure><img src="boxandarrow.c4.png" alt="The same Person/Email example in C4 notation: System Context, Container and Deployment diagrams"></figure> | The Person/Email example above, redrawn to the C4 spec:<br/><br/><table><tr><th>Box and arrow</th><th>C4 diagram</th></tr><tr><td>Conceptual</td><td>System Context</td></tr><tr><td>Logical</td><td>Container</td></tr><tr><td>Physical</td><td>Deployment</td></tr></table><br/>C4 has no conceptual level. System Context is the closest, and it is still about a software system. <br/><br/>And there is a lot of C4 "paraphernalia". Some cognitive effort is in order here.|
 
-What C4 adds:
+What C4 adds (on a plate of an unsuspecting developer):
 
 - A type tag on every element: `[Person]`, `[Software System]`, `[Container]`, `[Deployment Node]`.
 - A description on every element.
