@@ -8,6 +8,7 @@ chapters: ["bpt"]
 author: "Dusan B. Jovanovic"
 cover:
   image: "dbj_bpt_left_to_right.png"
+lightbox: true
 ---
 
 {{< callout type="important" >}}
@@ -74,6 +75,9 @@ For readers who want the engineering framing rather than the governance one.
 
 - **WFL2026** — our label for the implementation artifact, the plumbing above. [Dapr](https://dapr.io/), [Temporal](https://temporal.io/) and relatives: code-first durable orchestration for distributed systems, promising persistent state, survived crashes, managed retries. It exists because modern applications are constellations of microservices and AI agents landing in production as containers, and something has to track where each one is *right now*. Lives entirely in **Technology (T)**. Optional.
 - **The analytical workflow** — [Cawemo](https://cawemo.com/), [BPMN](https://www.omg.org/spec/BPMN/). A description used to align stakeholders, belonging to **Product (P)**, produced by business analysts in a form the T domain can consume. **Business (B)** does not need this tool; TOGAF's Business Architecture is one segment among eight, and workflow is barely in it.
+
+<img src="boxandarrow.workflow.drawio.png" alt="Swimlane workflow: Business declares at the Conceptual stage, Product carries Logical and Physical refinement, Engineering implements at the Implementation stage" style="max-width:50%">
+
 - **BPT** — not a workflow at all. The governance structure that deliberately decouples B from T with P as the bridge.
 
 ### Why the implementation artifact does not leak upward
