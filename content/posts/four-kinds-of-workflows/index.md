@@ -25,6 +25,8 @@ That is the whole idea. Steps, order, a record of position, and a rule for what 
 
 Every modern use of the word is a descendant of that slip, but they have drifted so far apart that they now name different things owned by different people:
 
+<span id="three-way-split"></span>
+
 1. **The operational loop.** The rhythm by which your organization decides what to build and confirms it was worth building. In [DBJ Method](https://method.dbj.org/) this is [BPT](https://method.dbj.org/bpt). It is governance — the "what" and the "why." It is not a diagram and not code, and it is the only one of the three the board actually owns.
 
 2. **The description.** A business analyst's diagram of a process, drawn so that stakeholders agree on what the process *is* before anyone builds it. This is the Product domain's tool. It exists to be read by humans and handed to engineers.
@@ -69,24 +71,28 @@ Once you separate the three by the level of abstraction they cover, most of the 
 
 For readers who want the engineering framing rather than the governance one.
 
-### The same three, in BPT terms
+### They confused the three, here is some clearup in BPT terms
 
 ![The BPT operating model](https://method.dbj.org/visuals/dbj_bpt/dbj-bpt-opmodel-clogs.png)
 
-- **WFL2026** — our label for the implementation artifact, the plumbing above. [Dapr](https://dapr.io/), [Temporal](https://temporal.io/) and relatives: code-first durable orchestration for distributed systems, promising persistent state, survived crashes, managed retries. It exists because modern applications are constellations of microservices and AI agents landing in production as containers, and something has to track where each one is *right now*. Lives entirely in **Technology (T)**. Optional.
-- **The analytical workflow** — [Cawemo](https://cawemo.com/), [BPMN](https://www.omg.org/spec/BPMN/). A description used to align stakeholders, belonging to **Product (P)**, produced by business analysts in a form the T domain can consume. **Business (B)** does not need this tool; TOGAF's Business Architecture is one segment among eight, and workflow is barely in it.
+1. Workflows modern in 2026; <span id="wfl2026">**WFL2026**</span> — our label for the implementation artifact, the plumbing above. 
+   1. [Dapr](https://dapr.io/), [Temporal](https://temporal.io/) and relatives: code-first durable orchestrations for distributed systems, promising persistent state, survived crashes, managed retries. These exists because developers have hard time with modern applications constellations of microservices and AI agents landing in production as containers, and something has to track where each one is *right now*. These Live entirely in **Technology (T)**. Optional.
+      1. **Important and obfuscated by marketing**: `Dapr` is a development time artifact. It "disappears" on deployments. I am not familiar with `Tamporal`.
+2. **The analytical workflow** — [Cawemo](https://cawemo.com/), [BPMN](https://www.omg.org/spec/BPMN/). 
+   1. A description used to align stakeholders, belonging to **Product (P)**, produced by business analysts in a form the T domain can consume. Strictly speaking **Business (B)** does not need this tool; TOGAF's Business Architecture is one segment among eight, and workflow is barely in it.
+3. **DBJ Method** — is not a workflow. The BPT is the governance structure that deliberately decouples B from T with P as the bridge. But in there is a simple top level workflow; I think very useful, for reaching the common ground.
+  - <img src="boxandarrow.workflow.drawio.png" alt="Swimlane workflow: Business declares at the Conceptual stage, Product carries Logical and Physical refinement, Engineering implements at the Implementation stage" style="max-width:50%">
+    - because it is generic and simple it is strong and feasible
 
-<img src="boxandarrow.workflow.drawio.png" alt="Swimlane workflow: Business declares at the Conceptual stage, Product carries Logical and Physical refinement, Engineering implements at the Implementation stage" style="max-width:50%">
 
-- **BPT** — not a workflow at all. The governance structure that deliberately decouples B from T with P as the bridge.
+### BPT Domains are decoupled
+#### In BPT the implementation artifacts do not leak upwards
 
-### Why the implementation artifact does not leak upward
+[WFL2026](#wfl2026) sits in T (because they are dev time tools). If a business rule changes at the BPT loop top level, the logical flow in P might need updating — but the physical workflow in T is a black box that executes whatever logic it is given. The top level loop does not notice. [WFL2026](#wfl2026) consists of implementation artifacts at a lower level of granularity.
 
-WFL2026 sits in T. If a business rule changes at the BPT loop level, the logical flow in P may need updating — but the physical workflow in T is a black box that executes whatever logic it is given. The loop does not notice and should not have to. WFL2026 consists of implementation artifacts at a lower level of granularity.
+Treating [WFL2026](#wfl2026) as encapsulated in T — keeps the boundary clean and the T domain decoupled. 
 
-Treating WFL2026 as encapsulated in T — something that turns T's definitions into stateful, recoverable reality — keeps the boundary clean. The operational loop governs; the implementation artifact executes.
-
-### The two axes
+### Appendix: Engineers POV aka The two axes
 
 Engineers usually cut this space differently, by scope and by persistence:
 
@@ -96,4 +102,4 @@ Engineers usually cut this space differently, by scope and by persistence:
 | **Durable** | BPMN/BPEL engine, persisted process state (Camunda, legacy BPEL) | Temporal, DBOS, Azure Durable Functions |
 | **Standard** | Paper/manual process, or BPMN diagram with no persistence guarantee | Plain function call chain, no crash recovery |
 
-This is a useful cut for choosing tools. It is not a useful cut for deciding ownership, because it says nothing about who is accountable for the result — which is the question the three-way split above answers.
+This is a useful cut for choosing tools. It is not a useful cut for deciding ownership, because it says nothing about who is accountable for the result — which is the question the [three-way split](#three-way-split) above answers.
