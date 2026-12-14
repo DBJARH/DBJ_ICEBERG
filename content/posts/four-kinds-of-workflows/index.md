@@ -71,11 +71,17 @@ Once you separate the three by the level of abstraction they cover, most of the 
 
 For readers who want the engineering framing rather than the governance one.
 
-### They confused the three, here is some clearup in BPT terms
+### Three way split
 
-![The BPT operating model](https://method.dbj.org/visuals/dbj_bpt/dbj-bpt-opmodel-clogs.png)
+They confused the three, here is some clearup.
 
-1. Workflows modern in 2026; <span id="wfl2026">**WFL2026**</span> — our label for the implementation artifact, the plumbing above. 
+<!-- ![The BPT operating model](https://method.dbj.org/visuals/dbj_bpt/dbj-bpt-opmodel-clogs.png) -->
+
+<br/>
+<span id="wfl2026">**WFL2026**</span>
+<br/>
+
+1. Workflows modern in 2026;  — our label for the implementation artifact, the plumbing above. 
    1. [Dapr](https://dapr.io/), [Temporal](https://temporal.io/) and relatives: code-first durable orchestrations for distributed systems, promising persistent state, survived crashes, managed retries. These exists because developers have hard time with modern applications constellations of microservices and AI agents landing in production as containers, and something has to track where each one is *right now*. These Live entirely in **Technology (T)**. Optional.
       1. **Important and obfuscated by marketing**: `Dapr` is a development time artifact. It "disappears" on deployments. I am not familiar with `Tamporal`.
 2. **The analytical workflow** — [Cawemo](https://cawemo.com/), [BPMN](https://www.omg.org/spec/BPMN/). 
@@ -86,13 +92,14 @@ For readers who want the engineering framing rather than the governance one.
 
 
 ### BPT Domains are decoupled
-#### In BPT the implementation artifacts do not leak upwards
+
+Therefore in BPT the implementation artifacts do not leak.
 
 [WFL2026](#wfl2026) sits in T (because they are dev time tools). If a business rule changes at the BPT loop top level, the logical flow in P might need updating — but the physical workflow in T is a black box that executes whatever logic it is given. The top level loop does not notice. [WFL2026](#wfl2026) consists of implementation artifacts at a lower level of granularity.
 
 Treating [WFL2026](#wfl2026) as encapsulated in T — keeps the boundary clean and the T domain decoupled. 
 
-### Appendix: Engineers POV aka The two axes
+### Appendix: Engineers [POV](https://www.merriam-webster.com/dictionary/POV) aka The two axes
 
 Engineers usually cut this space differently, by scope and by persistence:
 
@@ -102,4 +109,4 @@ Engineers usually cut this space differently, by scope and by persistence:
 | **Durable** | BPMN/BPEL engine, persisted process state (Camunda, legacy BPEL) | Temporal, DBOS, Azure Durable Functions |
 | **Standard** | Paper/manual process, or BPMN diagram with no persistence guarantee | Plain function call chain, no crash recovery |
 
-This is a useful cut for choosing tools. It is not a useful cut for deciding ownership, because it says nothing about who is accountable for the result — which is the question the [three-way split](#three-way-split) above answers.
+This is a useful [POV](https://www.merriam-webster.com/dictionary/POV) for choosing tools. It is not a useful cut for deciding ownership, because it says nothing about who is accountable for the result — which is the question the [three-way split](#three-way-split) above answers.
