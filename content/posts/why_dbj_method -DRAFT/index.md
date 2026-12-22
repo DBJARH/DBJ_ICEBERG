@@ -6,7 +6,7 @@ description: "Why DBJ Method exists, what problem it solves, and how its motivat
 tags: ["DBJ Method", "TOGAF", "enterprise-architecture"]
 chapters: ["method"]
 author: "Dusan B. Jovanovic"
-draft: false
+draft: true
 featured: true
 pinned: true
 cover:
