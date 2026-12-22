@@ -50,7 +50,7 @@ body:not(.list) .main {
 }
 
 .home-grid--pinned .home-grid-thumb img {
-    object-fit: contain;
+    object-fit: cover;
 }
 
 .home-grid--pinned .home-grid-title {

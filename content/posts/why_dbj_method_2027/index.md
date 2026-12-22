@@ -6,11 +6,11 @@ description: "Why DBJ Method exists, what problem it solves, and how its motivat
 tags: ["2027", "DBJ Method", "TOGAF", "enterprise-architecture"]
 chapters: ["method"]
 author: "Dusan B. Jovanovic"
-draft: true
+draft: false
 featured: true
 pinned: true
 cover:
-  image: "lady_architect_whiteboard.png"
+  image: "rroi-santa-2027-21x9.png"
 ---
 
 ### 'Tis the season for resolutions, eggnog, and the annual ritual of promising next year will be different.
